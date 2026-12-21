@@ -1,0 +1,423 @@
+{
+  "@@locale": "en",
+  "appName": "MTEcom",
+  "commonRetry": "Retry",
+  "commonCancel": "Cancel",
+  "commonConfirm": "Confirm",
+  "commonSave": "Save",
+  "commonDelete": "Delete",
+  "commonEdit": "Edit",
+  "commonClose": "Close",
+  "commonLoading": "Loading...",
+  "commonSearch": "Search",
+  "commonApply": "Apply",
+  "commonClear": "Clear",
+  "commonSeeAll": "See all",
+  "commonSignIn": "Sign in",
+  "commonSignOut": "Sign out",
+  "commonCreateAccount": "Create account",
+  "navBuyerHome": "Home",
+  "navBuyerBrowse": "Browse",
+  "navBuyerCart": "Cart",
+  "navBuyerOrders": "Orders",
+  "navBuyerAccount": "Account",
+  "navMerchantOverview": "Overview",
+  "navMerchantOrders": "Orders",
+  "navMerchantProducts": "Products",
+  "navMerchantInventory": "Inventory",
+  "navMerchantMore": "More",
+  "authWelcomeBack": "Welcome back",
+  "authLoginSubtitle": "Sign in to shop, track orders, or manage your store",
+  "authCreateAccountTitle": "Create your account",
+  "authRegisterSubtitle": "Join MTEcom to shop across independent stores",
+  "authEmailLabel": "Email address",
+  "authPasswordLabel": "Password",
+  "authNameLabel": "Full name",
+  "authConfirmPasswordLabel": "Confirm password",
+  "authForgotPassword": "Forgot password?",
+  "authForgotPasswordTitle": "Reset your password",
+  "authForgotPasswordSubtitle": "Enter your email and we will send you a reset token.",
+  "authSendResetLink": "Send reset instructions",
+  "authResetEmailSent": "If an account exists for this email, reset instructions have been sent.",
+  "authResetTokenLabel": "Reset token",
+  "authNewPasswordLabel": "New password",
+  "authResetPasswordAction": "Update password",
+  "authResetSuccess": "Password updated. You can now sign in.",
+  "authNoAccount": "New to MTEcom?",
+  "authHaveAccount": "Already have an account?",
+  "authContinueAsGuest": "Continue browsing as guest",
+  "authCartMergedBanner": "Your guest cart was merged into your account.",
+  "gateMaintenanceTitle": "Scheduled Maintenance",
+  "gateMaintenanceFallback": "We are performing maintenance to improve MTEcom. Please try again shortly.",
+  "gateForceUpdateTitle": "Update Required",
+  "gateForceUpdateMessage": "A newer version ({latestVersion}) of MTEcom is required to continue.",
+  "@gateForceUpdateMessage": {
+    "placeholders": {
+      "latestVersion": {
+        "type": "String"
+      }
+    }
+  },
+  "gateUpdateNow": "Update now",
+  "modeSwitchToMerchant": "Switch to Merchant ERP",
+  "modeSwitchToBuyer": "Switch to Buyer Mode",
+  "merchantSelectStore": "Select Store",
+  "merchantNoStoreTitle": "Start selling on MTEcom",
+  "merchantNoStoreSubtitle": "Apply for a vendor store to manage products, inventory, and orders from your phone.",
+  "merchantApplyNow": "Become a Vendor",
+  "merchantPendingTitle": "Store Application Pending",
+  "merchantPendingSubtitle": "Your store \"{storeName}\" is currently under review by our team.",
+  "@merchantPendingSubtitle": {
+    "placeholders": {
+      "storeName": {
+        "type": "String"
+      }
+    }
+  },
+  "merchantSuspendedTitle": "Store Suspended",
+  "merchantSuspendedSubtitle": "Access to \"{storeName}\" is currently suspended. Contact platform support for assistance.",
+  "@merchantSuspendedSubtitle": {
+    "placeholders": {
+      "storeName": {
+        "type": "String"
+      }
+    }
+  },
+  "platformStaffWebOnlyNotice": "Platform Admin Console is available on the web portal. Buyer and Vendor features remain available here.",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "errorNetwork": "Unable to reach the server. Check your connection and try again.",
+  "errorUnauthorized": "Your session has expired. Please sign in again.",
+  "errorForbidden": "You do not have permission to perform this action.",
+  "errorNotFound": "The requested item could not be found.",
+  "errorRateLimited": "Too many requests. Please wait a moment and try again.",
+  "errorConflict": "This request conflicts with a recent change. Please refresh and try again.",
+  "marketplaceSearchHint": "Search products, brands & stores...",
+  "marketplaceHeroTitle": "Shop independent stores in one place",
+  "marketplaceHeroSubtitle": "Curated multi-vendor catalog with transparent stock & verified reviews.",
+  "marketplaceExploreNow": "Explore Catalog",
+  "marketplaceCompareTooltip": "Compare",
+  "marketplaceWishlistTooltip": "Wishlist",
+  "marketplaceCategoriesTitle": "Categories",
+  "marketplaceHotDealsTitle": "Hot Deals",
+  "marketplaceFeaturedTitle": "Featured Products",
+  "marketplaceNewArrivalsTitle": "New Arrivals",
+  "marketplaceStoresTitle": "Featured Stores",
+  "greetingMorning": "Good morning",
+  "greetingAfternoon": "Good afternoon",
+  "greetingEvening": "Good evening",
+  "marketplaceGuestShopper": "Guest Shopper",
+  "marketplaceDeliverToSavedAddress": "Deliver to your saved address",
+  "marketplaceSaved": "Saved",
+  "marketplaceVisitStore": "Visit Store",
+  "marketplaceVerifiedStoreFallback": "Verified store on MTEcom",
+  "productAddedToCart": "Added \"{title}\" to cart",
+  "@productAddedToCart": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "productViewCart": "View Cart",
+  "productCompareListFull": "Compare list is full (max 4 products)",
+  "productRemovedFromCompare": "Removed from compare",
+  "productAddedToCompare": "Added to compare ({count}/4)",
+  "@productAddedToCompare": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productUnavailable": "Unavailable",
+  "productSoldOut": "Sold out",
+  "productFastDeliveryFreeShipping": "Fast delivery · Free shipping",
+  "productFastDelivery": "Fast delivery",
+  "productFreeShipping": "Free shipping",
+  "erpOverviewTitle": "Overview",
+  "erpOrdersTitle": "Orders",
+  "erpProductsTitle": "Products",
+  "erpInventoryTitle": "Inventory",
+  "erpCustomersTitle": "Customers CRM",
+  "erpCouponsTitle": "Coupons",
+  "erpReviewsTitle": "Reviews Moderation",
+  "erpTeamTitle": "Team & Roles",
+  "erpAuditLogTitle": "Audit Log",
+  "erpStoreSettingsTitle": "Store Settings",
+  "erpStorefrontCustomizerTitle": "Storefront Customizer",
+  "erpWarehousesTitle": "Warehouses",
+  "erpSuppliersTitle": "Suppliers",
+  "erpPurchaseOrdersTitle": "Purchase Orders",
+  "erpTransfersTitle": "Stock Transfers",
+  "erpMovementsTitle": "Stock Movements Ledger",
+  "commonSaving": "Saving...",
+  "commonUnknown": "Unknown",
+  "productDetailAddedToCart": "Added to cart",
+  "productDetailEditReview": "Edit Review",
+  "productDetailWriteReviewTitle": "Write a Review",
+  "productDetailWriteReviewAction": "Write Review",
+  "productDetailReviewTitleLabel": "Title (optional)",
+  "productDetailReviewBodyLabel": "Your Review",
+  "productDetailNotFound": "Product not found",
+  "productDetailInCompareTooltip": "In compare list",
+  "productDetailAddCompareTooltip": "Add to compare",
+  "productDetailOutOfStock": "Out of Stock",
+  "productDetailAddToCart": "Add to Cart",
+  "productDetailStockCountSku": "{count} in stock · SKU {sku}",
+  "@productDetailStockCountSku": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "sku": {
+        "type": "String"
+      }
+    }
+  },
+  "productDetailInStockSku": "In stock · SKU {sku}",
+  "@productDetailInStockSku": {
+    "placeholders": {
+      "sku": {
+        "type": "String"
+      }
+    }
+  },
+  "productDetailOutOfStockSku": "Out of stock · SKU {sku}",
+  "@productDetailOutOfStockSku": {
+    "placeholders": {
+      "sku": {
+        "type": "String"
+      }
+    }
+  },
+  "productDetailDescription": "Description",
+  "productDetailCustomerReviews": "Customer Reviews ({count})",
+  "@productDetailCustomerReviews": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productDetailNoReviews": "No reviews yet.",
+  "erpCustomizerThemeUpdated": "Storefront theme updated",
+  "erpCustomizerDeleteSectionTitle": "Delete Section",
+  "erpCustomizerDeleteSectionMessage": "Remove \"{label}\" from your storefront?",
+  "@erpCustomizerDeleteSectionMessage": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "erpCustomizerLivePreview": "Live Preview",
+  "erpCustomizerTabTheme": "Theme (43)",
+  "erpCustomizerTabSections": "Sections",
+  "erpCustomizerModeLight": "Light",
+  "erpCustomizerModeDark": "Dark",
+  "erpCustomizerModeSystem": "System",
+  "erpCustomizerSaveTheme": "Save Theme",
+  "erpCustomizerNoSectionsTitle": "No storefront sections yet",
+  "erpCustomizerNoSectionsSubtitle": "Fallback product grid will be displayed to shoppers.",
+  "erpProductSelectCategoryError": "Please select a category before saving.",
+  "erpProductInvalidPrice": "Invalid price on variant {index}",
+  "@erpProductInvalidPrice": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductInvalidCostPrice": "Invalid cost price on variant {index}",
+  "@erpProductInvalidCostPrice": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductInvalidComparePrice": "Invalid compare-at price on variant {index}",
+  "@erpProductInvalidComparePrice": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductEditTitle": "Edit Product",
+  "erpProductNewTitle": "New Product",
+  "erpProductLockedByModeration": "Locked by Moderation",
+  "erpProductSaveAction": "Save Product",
+  "erpProductSuspendedBannerTitle": "Suspended by Platform Moderation",
+  "erpProductSuspendedBannerFallback": "This listing violated marketplace policies and cannot be edited or republished until restored.",
+  "erpProductTitleLabel": "Product Title",
+  "erpProductTitleRequired": "Title",
+  "erpProductCategoryLabel": "Category",
+  "erpProductStatusLabel": "Status",
+  "erpProductSuspendedStatus": "Suspended by Platform",
+  "erpProductSpecsLabel": "Specifications (optional)",
+  "erpProductFastDeliverySubtitle": "Highlight expedited fulfillment on storefront cards",
+  "erpProductFreeShippingSubtitle": "Show free shipping badge for this product",
+  "erpProductImagesHeader": "Images ({count})",
+  "@erpProductImagesHeader": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductUploading": "Uploading...",
+  "erpProductUpload": "Upload",
+  "erpProductVariantsHeader": "Variants ({count})",
+  "@erpProductVariantsHeader": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductAddVariant": "Add Variant",
+  "erpProductVariantDefaultLabel": "Variant {index} (Default)",
+  "@erpProductVariantDefaultLabel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductVariantLabel": "Variant {index}",
+  "@erpProductVariantLabel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "erpProductMarginLabel": "Margin {pct}%",
+  "@erpProductMarginLabel": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "erpProductSkuLabel": "SKU",
+  "erpProductPriceLabel": "Price",
+  "erpProductCostLabel": "Cost",
+  "erpProductCompareAtLabel": "Compare At (opt)",
+  "erpProductStockLabel": "Stock",
+  "summarySubtotal": "Subtotal",
+  "summaryShipping": "Shipping",
+  "summaryDiscount": "Discount",
+  "summaryTotal": "Total",
+  "checkoutTitle": "Checkout",
+  "checkoutPlaceOrder": "Place Order · {total}",
+  "@checkoutPlaceOrder": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutShippingAddress": "Shipping Address",
+  "checkoutAddNew": "Add New",
+  "checkoutNoAddress": "No shipping address saved yet.",
+  "checkoutAddShippingAddress": "Add Shipping Address",
+  "checkoutSaveAddress": "Save Address",
+  "checkoutPaymentMethod": "Payment Method",
+  "checkoutCashOnDelivery": "Cash on Delivery",
+  "checkoutPayUponDelivery": "Pay upon delivery",
+  "checkoutDevMockPayment": "Mock Instant Payment",
+  "checkoutDevMockPaymentSubtitle": "Simulated online payment (test mode)",
+  "checkoutMethodLabel": "Method",
+  "checkoutCodValue": "Cash on Delivery (COD)",
+  "checkoutOrderSummary": "Order Summary",
+  "checkoutVendorItems": "{vendorName} ({count} items)",
+  "@checkoutVendorItems": {
+    "placeholders": {
+      "vendorName": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkoutCouponLabel": "Coupon ({code})",
+  "@checkoutCouponLabel": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "cartEmptyTitle": "Your cart is empty",
+  "cartEmptySubtitle": "Add products from any store to start shopping.",
+  "cartBrowseProducts": "Browse products",
+  "cartResolveBlockers": "Resolve before checkout:",
+  "cartDiscounts": "Discounts",
+  "cartProceedToCheckout": "Proceed to Checkout ({count})",
+  "@cartProceedToCheckout": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartVendorShipping": "Ship: {amount}",
+  "@cartVendorShipping": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartItemSku": "SKU: {sku}",
+  "@cartItemSku": {
+    "placeholders": {
+      "sku": {
+        "type": "String"
+      }
+    }
+  },
+  "cartPriceChangedFrom": "Price changed from {price}",
+  "@cartPriceChangedFrom": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "cartCouponHint": "Store coupon code",
+  "cartVendorUnavailableHint": "Store temporarily unavailable",
+  "statusActive": "Active",
+  "statusDefault": "Default",
+  "statusPublished": "Published",
+  "statusDelivered": "Delivered",
+  "statusPaid": "Paid",
+  "statusCompleted": "Completed",
+  "statusReceived": "Received",
+  "statusApproved": "Approved",
+  "statusPending": "Pending",
+  "statusPendingPayment": "Pending Payment",
+  "statusProcessing": "Processing",
+  "statusPacked": "Packed",
+  "statusOrdered": "Ordered",
+  "statusInTransit": "In Transit",
+  "statusPartial": "Partial",
+  "statusReturnRequested": "Return Requested",
+  "statusDraft": "Draft",
+  "statusLowStock": "Low Stock",
+  "statusFlagged": "Flagged",
+  "statusConfirmed": "Confirmed",
+  "statusShipped": "Shipped",
+  "statusDispatched": "Dispatched",
+  "statusCancelled": "Cancelled",
+  "statusSuspended": "Suspended",
+  "statusRemoved": "Removed",
+  "statusRejected": "Rejected",
+  "statusFailed": "Failed",
+  "statusRefunded": "Refunded",
+  "statusReturned": "Returned",
+  "statusArchived": "Archived"
+}

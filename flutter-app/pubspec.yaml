@@ -1,0 +1,77 @@
+# Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only).
+# See the root LICENSE file for details.
+name: mtecom_app
+description: MTEcom v2 Multi-Vendor Marketplace & Merchant ERP Mobile Application
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.1.1
+  bloc_concurrency: ^0.3.0
+
+  # Navigation
+  go_router: ^15.1.2
+
+  # Networking
+  dio: ^5.8.0+1
+
+  # Storage
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.5.3
+
+  # Functional & Value Equality
+  fpdart: ^1.1.1
+  equatable: ^2.0.7
+
+  # Dependency Injection
+  get_it: ^8.0.3
+
+  # Theming & UI
+  flex_color_scheme: ^8.2.0
+  fl_chart: ^0.71.0
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+
+  # Media, Platform & Utilities
+  image_picker: ^1.1.2
+  package_info_plus: ^8.3.0
+  url_launcher: ^6.3.1
+  uuid: ^4.5.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-400.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-500.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-600.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-700.ttf
+          weight: 700
+    - family: DMMono
+      fonts:
+        - asset: assets/fonts/DMMono-400.ttf
+          weight: 400
+        - asset: assets/fonts/DMMono-500.ttf
+          weight: 500

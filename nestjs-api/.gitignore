@@ -1,0 +1,62 @@
+# Compiled template files and node_modules
+node_modules/
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+lib-cov
+coverage
+.nyc_output
+
+# Grunt folders
+.grunt
+
+# Bower dependency folders
+bower_components
+
+# node-gyp rebuild files
+build/config.gypi
+*.node
+
+/uploads/
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history
+.output
+
+# Systems files
+.DS_Store
+Thumbs.db
+
+# Environmental variables
+.env
+.env.*
+!.env.example
+# .env.production
+# .env.local

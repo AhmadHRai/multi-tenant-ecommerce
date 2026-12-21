@@ -1,0 +1,10 @@
+# Reference projects & archived legacy frontend (never commit)
+_references/
+
+# Local-only engineering notes & handoff docs
+project-details/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
